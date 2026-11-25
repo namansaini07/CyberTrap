@@ -1,0 +1,20 @@
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local environment files and secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Cowrie logs, captured files, and evidence
+logs/
+downloads/
+evidence_manifest.json
+
+# Local geolocation database
+*.mmdb
+analyzer/GeoLite2-Country_*/

@@ -1,0 +1,3 @@
+{"eventid":"cowrie.login.failed","username":"root","session":"test-1"}
+This is not valid JSON
+{"eventid":"cowrie.login.success","username":"testuser","session":"test-2"}
